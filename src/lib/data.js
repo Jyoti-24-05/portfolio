@@ -141,17 +141,17 @@ export const skills = {
 };
 
 export const experience = [
-  // {
-  //   role: "CyberSecurity Intern",
-  //   org: "CCL Ranchi",
-  //   location: "Ranchi Jharkhand",
-  //   period: "June 2026 – July 2026",
-  //   bullets: [
-  //     "Performed DFIR operations on a simulated industrial power-generation environment, investigating cyber intrusions targeting converged IT/OT infrastructure, SCADA networks, and PLC-based control systems.",
-  //     "Correlated firewall telemetry, VPN activity, Modbus register states, and firmware hash validations to identify attack vectors, compromised controllers, and manipulation of critical operational parameters.",
-  //     "Remediated control-system compromise by isolating malicious network access, restoring trusted PLC firmware and register configurations, and recovering stable plant operations through coordinated IT and OT incident response actions.",
-  //   ],
-  // },
+  {
+    role: "Summer Intern",
+    org: "CCL Ranchi",
+    location: "Ranchi Jharkhand",
+    period: "June 2026 – July 2026",
+    bullets: [
+      "Built an enterprise-grade cyber threat attribution engine leveraging MITRE ATT&CK v16 intelligence to classify 170+ global APT groups and generate Top-3 threat actor predictions from observed attack techniques.",
+      "Engineered an end-to-end pipeline parsing STIX 2.1 data into sparse ML-ready feature matrices; implemented imbalance handling using SMOTE, and class-weighted ensemble learning.",
+      "Developed a production-oriented FastAPI inference service with Optuna, MLflow, and SHAP for hyperparameter optimization, experiment tracking, and interpretable threat attribution.",
+    ],
+  },
   {
     role: "Executive Body Member",
     org: "Institute of Engineering and Technology (IET)",
