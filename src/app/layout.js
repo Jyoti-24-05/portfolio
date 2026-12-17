@@ -4,6 +4,9 @@ export const metadata = {
   title: "Jyoti Kumari | Software Developer",
   description:
     "Software Developer & ECE student at BIT Mesra. I build performant, accessible web applications and ML systems.",
+  icons: {
+    icon: "/portfolio.png",
+  },
   keywords: [
     "Jyoti Kumari",
     "Software Developer",

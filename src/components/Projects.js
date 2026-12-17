@@ -152,7 +152,7 @@ function StatusBadge({ status }) {
   }
   return (
     <span className="font-mono text-xs text-fg-muted/60 bg-bg-accent/40 px-2 py-0.5 rounded">
-      Coming Soon
+      UnderReview
     </span>
   );
 }

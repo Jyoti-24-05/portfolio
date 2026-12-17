@@ -126,11 +126,10 @@ export const projects = [
       "A multi-modal ML pipeline that fuses structured NSL-KDD network telemetry with unstructured HDFS logs via TF-IDF into a 91-dimensional feature space, compressed by a deep autoencoder. A stacked XGBoost, Random Forest and Logistic Regression ensemble reaches 95.98% accuracy and 1.00 ROC-AUC.",
     tech: ["Python", "Scikit-Learn", "TensorFlow", "XGBoost"],
     image: "/screenshots/nids.png",
-    liveUrl: null,
-    paperUrl: "https://drive.google.com/file/d/1wdKusEAYzNJ4IhhA1NKOVNKzMulrw4lG/view?usp=drivesdk",
+    liveUrl: "https://drive.google.com/file/d/1wdKusEAYzNJ4IhhA1NKOVNKzMulrw4lG/view?usp=drivesdk",
     githubUrl: "https://github.com/Jyoti-24-05/ELBIDS",
     status: "Paper Under Review",
-    featured: false,
+    featured: true,
     highlights: [
       "Fused 41 NSL-KDD features with 50 HDFS log features into a 91-dim space",
       "Deep autoencoder (91→64→32→10) for non-linear dimensionality reduction",
