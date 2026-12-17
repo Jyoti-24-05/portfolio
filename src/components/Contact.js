@@ -38,9 +38,12 @@ export default function Contact() {
       {/* Social row */}
       <RevealOnScroll delay={240}>
         <div className="flex items-center justify-center gap-8 mt-14">
-          {[
+           {[
             { label: "GitHub", href: personal.github },
             { label: "LinkedIn", href: personal.linkedin },
+            { label: "LeetCode", href: personal.leetcode },
+            { label: "CodeChef", href: personal.codechef },
+            { label: "Codeforces", href: personal.codeforces },
             { label: "Email", href: `mailto:${personal.email}` },
           ].map(({ label, href }) => (
             <a

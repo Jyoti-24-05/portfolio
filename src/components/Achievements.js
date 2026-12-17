@@ -1,4 +1,4 @@
-import { achievements } from "../lib/data";
+import { achievements, personal } from "../lib/data";
 import SectionHeading from "./SectionHeading";
 import RevealOnScroll from "./RevealOnScroll";
 
@@ -9,7 +9,7 @@ export default function Achievements() {
         <SectionHeading number="06" title="Achievements" />
       </RevealOnScroll>
 
-      <div className="grid md:grid-cols-3 gap-5">
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
         {achievements.map((item, i) => (
           <RevealOnScroll key={i} delay={i * 100}>
             <div className="group relative bg-bg-card border border-border/50 rounded-lg p-6 overflow-hidden card-hover sage-glow h-full">
@@ -19,29 +19,46 @@ export default function Achievements() {
                 {item.title}
               </h3>
               <p className="text-fg-muted text-base leading-relaxed">{item.description}</p>
+              {item.link && (
+                <a
+                  href={item.link}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="relative inline-block mt-4 font-mono text-sm text-sage hover:underline underline-offset-4"
+                >
+                  View ↗
+                </a>
+              )}
             </div>
           </RevealOnScroll>
         ))}
       </div>
 
-      {/* LeetCode stats bar */}
+      {/* Competitive programming profiles */}
       <RevealOnScroll delay={150}>
-        <div className="mt-6 bg-bg-card border border-border/50 rounded-lg p-5 flex flex-wrap items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <span className="font-mono text-sm text-sage tracking-widest">LEETCODE STATS</span>
-          </div>
-          <div className="flex flex-wrap gap-6">
+        <div className="mt-6 bg-bg-card border border-border/50 rounded-lg p-5 flex flex-wrap items-center justify-between gap-6">
+          <span className="font-mono text-sm text-sage tracking-widest">COMPETITIVE PROGRAMMING</span>
+          <div className="flex flex-wrap gap-8">
             {[
-              { label: "Rating", val: "1710" },
-              { label: "Percentile", val: "Top 10%" },
-              { label: "Problems Solved", val: "300+" },
-              { label: "Focus Areas", val: "DP · Graphs · Trees" },
-            ].map(({ label, val }) => (
-              <div key={label} className="text-center">
-                <p className="font-display font-bold text-sage text-xl">{val}</p>
-                <p className="font-mono text-sm text-fg-muted">{label}</p>
-              </div>
+              { site: "LeetCode", rank: "Knight", href: personal.leetcode },
+              { site: "Codeforces", rank: "Specialist", href: personal.codeforces },
+              { site: "CodeChef", rank: "3 Star", href: personal.codechef },
+            ].map(({ site, rank, href }) => (
+              <a
+                key={site}
+                href={href}
+                target="_blank"
+                rel="noreferrer"
+                className="text-center group"
+              >
+                <p className="font-display font-bold text-sage text-xl group-hover:underline underline-offset-4">{rank}</p>
+                <p className="font-mono text-sm text-fg-muted group-hover:text-sage transition-colors duration-300">{site} ↗</p>
+              </a>
             ))}
+            <div className="text-center">
+              <p className="font-display font-bold text-sage text-xl">400+</p>
+              <p className="font-mono text-sm text-fg-muted">Problems Solved</p>
+            </div>
           </div>
         </div>
       </RevealOnScroll>
