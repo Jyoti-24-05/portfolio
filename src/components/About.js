@@ -36,7 +36,7 @@ export default function About() {
               <p className="text-fg-muted text-base leading-relaxed italic">
                 When I&apos;m not coding, you&apos;ll find me with a sketchbook or
                 painting — drawing has a way of sharpening how I see
-                composition and space, which shows up in every UI I design.
+                composition and space.
               </p>
             </div>
           </RevealOnScroll>

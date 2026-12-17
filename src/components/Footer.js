@@ -8,7 +8,7 @@ export default function Footer() {
         </span>
         <span className="mx-2 text-border">·</span>
         <a
-          href="https://brittanychiang.com"
+          href=""
           target="_blank"
           rel="noreferrer"
           className="text-fg-muted/70 hover:text-sage transition-colors duration-300"

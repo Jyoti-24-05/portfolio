@@ -9,10 +9,13 @@ export const personal = {
   phone: "+91-8797075142",
   github: "https://github.com/Jyoti-24-05",
   linkedin: "https://linkedin.com/in/jyoti-kumari-08a0b3287",
+  leetcode: "https://leetcode.com/u/SunShine242005/",
+  codechef: "https://www.codechef.com/users/zest_smile_68",
+  codeforces: "https://codeforces.com/profile/luz_24_05",
   bio: [
-    "I'm a third-year Electronics and Communication Engineering student at BIT Mesra with a passion for building software that sits at the intersection of clean architecture and real-world impact.",
-    "My work spans full-stack web development, machine learning pipelines, and agentic AI systems. Whether it's engineering a MERN stack platform, training ensemble models on network intrusion data, or wiring together LLM agents — I care deeply about correctness, performance, and the craft.",
-    "Beyond code, I find balance in drawing and painting. There's something about analog creativity that sharpens how I approach design problems — a habit of noticing composition, weight, and negative space that shows up in my UIs too.",
+    "I'm a final-year Electronics and Communication Engineering student at BIT Mesra with a passion for building software that sits at the intersection of clean architecture and real-world impact.",
+    "My work spans full-stack web development, machine learning pipelines, and agentic AI systems. Whether it's engineering a MERN stack platform, building a real-time computer-vision analytics service, or wiring together LLM agents — I care deeply about correctness, performance, and the craft.",
+    "Beyond code, I find balance in drawing and painting. There's something about analog creativity that sharpens how I approach design problems — a habit of noticing composition, weight, and negative space.",
   ],
 };
 
@@ -21,7 +24,7 @@ export const education = [
     school: "Birla Institute of Technology, Mesra",
     degree: "B.Tech, Electronics & Communication Engineering",
     period: "Sep 2023 – May 2027",
-    gpa: "8.5 / 10",
+    gpa: "8.62 / 10",
     location: "Ranchi, Jharkhand",
   },
   {
@@ -43,6 +46,43 @@ export const education = [
 export const projects = [
   {
     id: 1,
+    title: "BitConnect",
+    subtitle: "Campus Community Platform",
+    description:
+      "A campus social platform for students, clubs, and admins with 3-tier RBAC, JWT/Google/GitHub OAuth, and Zod validation. Redis TTL caching with invalidation, Helmet, rate limiting and mongo-sanitize keep the API fast and secure, while Socket.IO powers real-time RSVP notifications and Google Maps covers 7 campus place categories.",
+    tech: [ "MERN", "Socket.IO", "Redis", "OAuth", "Cloudinary" ],
+    image: "/screenshots/bitconnect.png",
+    liveUrl: "https://bit-connect-jyoti-24-05.vercel.app/",
+    githubUrl: "https://github.com/Jyoti-24-05/BitConnect_",
+    status: "live",
+    featured: true,
+    highlights: [
+      "3-tier RBAC with JWT, Google & GitHub OAuth, Zod validation",
+      "Redis TTL caching + invalidation, Helmet, rate limiting, express-mongo-sanitize",
+      "Real-time Socket.IO RSVP notifications, Cloudinary/Sharp uploads, Google Maps integration",
+    ],
+  },
+  {
+    id: 2,
+    title: "Store Intelligence System",
+    subtitle: "Real-Time Retail Analytics",
+    description:
+      "A real-time retail analytics system that detects, tracks and re-identifies people from CCTV footage using YOLOv8 and ByteTrack. An idempotent FastAPI ingest endpoint with PostgreSQL/SQLite persistence handles events reliably, and the service is containerised with Docker and covered by 27 pytest cases.",
+    tech: ["Python", "YOLOv8", "ByteTrack", "FastAPI", "SQLAlchemy", "Docker"],
+    image: "/screenshots/store-intelligence.png",
+    liveUrl: "https://youtu.be/t9r-6b6n4ng",
+    githubUrl: "https://github.com/Jyoti-24-05/store-intelligence-system",
+    status: "live",
+    featured: true,
+    highlights: [
+      "Person detection, tracking and re-ID from CCTV using YOLOv8 + ByteTrack",
+      "Idempotent /events/ingest endpoint with PostgreSQL/SQLite persistence",
+      "Dockerised, with 27 pytest cases for API, ingestion and edge cases",
+    ],
+  },
+  
+  {
+    id: 3,
     title: "Musix",
     subtitle: "Full-Stack Music Streaming Platform",
     description:
@@ -60,11 +100,11 @@ export const projects = [
     ],
   },
   {
-    id: 2,
+    id: 4,
     title: "Article → Podcast Agent",
     subtitle: "End-to-End AI Audio Pipeline",
     description:
-      "An agentic AI pipeline that transforms any web article into an immersive audio podcast using GPT-4o reasoning, Firecrawl for scraping, and ElevenLabs for voice synthesis.",
+      "An agentic AI pipeline that turns a web article into a downloadable MP3 in under 30 seconds — Firecrawl scraping, Groq LLaMA 3.3 70B summarisation and ElevenLabs voice synthesis, with multi-provider error recovery across free-tier APIs.",
     tech: ["Python", "Streamlit", "Groq", "ElevenLabs", "Firecrawl"],
     image: "/screenshots/podcast-agent.png",
     liveUrl: "https://5mftrnudx9kaescr3zqivz.streamlit.app/",
@@ -72,49 +112,33 @@ export const projects = [
     status: "live",
     featured: true,
     highlights: [
-      "Deterministic tool-calling logic improved pipeline reliability by 30%",
-      "Resilient error-handling layer parses diverse web schemas",
-      "Asynchronous audio processing with real-time Streamlit playback",
+       "Firecrawl → Groq LLaMA 3.3 70B → ElevenLabs TTS in under 30 seconds",
+      "Dynamic API-key management and graceful handling of 3 ElevenLabs failure states",
+      "Content truncation and multi-provider error recovery on free-tier APIs",
     ],
   },
-  {
-    id: 3,
-    title: "BitConnect",
-    subtitle: "Campus Community Platform",
-    description:
-      "A high-traffic MERN stack event portal centralising activity for 15+ student organisations — featuring WebSocket notifications, RSVP tracking, social sharing, and role-based access control.",
-    tech: [ "MERN", "Socket.IO", "Redis", "OAuth", "Cloudinary" ],
-    image: "/screenshots/bitconnect.png",
-    liveUrl: "https://bit-connect-jyoti-24-05.vercel.app/",
-    githubUrl: "https://github.com/Jyoti-24-05/BitConnect_",
-    status: "live",
-    featured: true,
-    highlights: [
-      "40% reduction in API response time via efficient DB indexing",
-      "RBAC system for Admins, Clubs, and Students",
-      "Real-time WebSocket notifications & RSVP tracking",
-    ],
-  },
-  {
-    id: 4,
-    title: "Network Intrusion Detection",
-    subtitle: "Ensemble ML Security System",
-    description:
-      "A high-performance ensemble model combining XGBoost and Random Forest to classify network threats across DoS, Probe, R2L, and U2R categories using the structured NSL-KDD dataset and unstructured HDFS logs.",
-    tech: ["Python", "TensorFlow", "Scikit-Learn", "XGBoost"],
-    image: "/screenshots/nids.png",
-    liveUrl: null,
-    githubUrl: "https://github.com/Jyoti-24-05/ELBIDS",
-    status: "Research Project",
-    featured: false,
-    highlights: [
-      " Achieved 99.98% accuracy and AUC-ROC 1.00 on 12,598 test records",
-      " Trained a symmetric deep autoencoder (43→8→43) in TensorFlow/Keras",
-      "ML pipeline fusing structured NSL-KDD network telemetry with unstructured HDFS logs",
-    ],
-  },
+  
   {
     id: 5,
+    title: "ELBIDS — Intrusion Detection",
+    subtitle: "Multi-Modal ML Security System",
+    description:
+      "A multi-modal ML pipeline that fuses structured NSL-KDD network telemetry with unstructured HDFS logs via TF-IDF into a 91-dimensional feature space, compressed by a deep autoencoder. A stacked XGBoost, Random Forest and Logistic Regression ensemble reaches 95.98% accuracy and 1.00 ROC-AUC.",
+    tech: ["Python", "Scikit-Learn", "TensorFlow", "XGBoost"],
+    image: "/screenshots/nids.png",
+    liveUrl: null,
+    paperUrl: "https://drive.google.com/file/d/1wdKusEAYzNJ4IhhA1NKOVNKzMulrw4lG/view?usp=drivesdk",
+    githubUrl: "https://github.com/Jyoti-24-05/ELBIDS",
+    status: "Paper Under Review",
+    featured: false,
+    highlights: [
+      "Fused 41 NSL-KDD features with 50 HDFS log features into a 91-dim space",
+      "Deep autoencoder (91→64→32→10) for non-linear dimensionality reduction",
+      "Compared five models and ensembles; stacked model hit 95.98% accuracy, 1.00 ROC-AUC",
+    ],
+  },
+  {
+    id: 6,
     title: "gst-invoice-generator",
     subtitle: "Automated GST Invoice Generator",
     description:
@@ -132,24 +156,26 @@ export const projects = [
 ];
 
 export const skills = {
-  languages: ["C++", "C", "Python", "Java", "JavaScript", "TypeScript", "SQL", "HTML/CSS"],
-  web: ["React.js", "Next.js", "Node.js", "Express.js", "RESTful APIs", "Socket.io", "Tailwind CSS"],
-  databases: ["MongoDB", "PostgreSQL", "MySQL"],
-  tools: ["Git", "GitHub", "Docker", "Linux", "Postman", "AWS (EC2, S3)"],
-  ml: ["Scikit-Learn", "PyTorch", "TensorFlow", "LangChain", "Pandas", "NumPy"],
-  concepts: ["DSA", "OOPs", "DBMS", "Operating Systems", "Computer Networks", "System Design"],
+  languages: ["C++", "Python", "JavaScript", "TypeScript", "SQL", "HTML/CSS"],
+  web: ["React.js", "Next.js", "Node.js", "Express.js", "FastAPI", "REST APIs", "Socket.IO", "Tailwind CSS"],
+  databases: ["MongoDB", "PostgreSQL", "Redis"],
+  tools: ["Git", "GitHub", "Docker", "Linux", "Postman", "CI/CD"],
+  ml: ["TensorFlow", "Scikit-Learn", "XGBoost", "OpenCV", "NumPy", "Pandas", "RAG", "LangChain", "pytest"],
+  concepts: ["DSA", "OOP", "DBMS", "Operating Systems", "Computer Networks"],
 };
-
 export const experience = [
   {
-    role: "Summer Intern",
-    org: "CCL Ranchi",
-    location: "Ranchi Jharkhand",
-    period: "June 2026 – July 2026",
+    role: "AI/ML Intern",
+    org: "CCL Ranchi — APT Attribution Engine",
+    location: "Ranchi, Jharkhand",
+    period: "June 2026 – July 2026",   
+    liveUrl: "https://apt-attribution-engine-3ercpguq6nmlectyqrzrj5.streamlit.app/",
+    githubUrl: "https://github.com/Jyoti-24-05/APT-Attribution-Engine",
+    Certificate: "https://drive.google.com/file/d/18-LnKPmZky1amr2h-hKC3TNNXxUQeKdG/view?usp=drivesdk",
     bullets: [
-      "Built an enterprise-grade cyber threat attribution engine leveraging MITRE ATT&CK v16 intelligence to classify 170+ global APT groups and generate Top-3 threat actor predictions from observed attack techniques.",
-      "Engineered an end-to-end pipeline parsing STIX 2.1 data into sparse ML-ready feature matrices; implemented imbalance handling using SMOTE, and class-weighted ensemble learning.",
-      "Developed a production-oriented FastAPI inference service with Optuna, MLflow, and SHAP for hyperparameter optimization, experiment tracking, and interpretable threat attribution.",
+      "Engineered a modular inference service that maps observed MITRE ATT&CK techniques to Top-3 threat-actor groups, serving predictions in under 200 ms.",
+      "Designed an end-to-end STIX 2.1 data pipeline transforming 168 documented groups into versioned, schema-consistent feature artifacts for model training and analytics.",
+      "Strengthened reliability with pytest contract and edge-case tests, latency benchmarks, and a data-integrity audit to detect any train/test leakage.",
     ],
   },
   {
@@ -167,23 +193,35 @@ export const experience = [
 
 export const achievements = [
   {
-    title: "Purplle Techathon Finalist",
+    icon: "",
+    title: "Purplle Tech Challenge 2026 — Finalist",
     description:
-      "built a store-intelligence-system using CCTV analytics, real-time event streaming, anomaly detection, and production-grade APIs.",
+      "Ranked in the top 8% of 35,000+ registered candidates; built a store-intelligence system using CCTV analytics, real-time event streaming and production-grade APIs.",
+    link: "https://drive.google.com/file/d/1-lejBzxgrS0h2ohCa6qKy2G-KakAMaZu/view?usp=drivesdk",
   },
   {
+    icon: "",
+    title: "Flipkart GRiD 8.0 — Semi-Finalist",
+    description:
+      "Advanced to Round 3 of Flipkart's national engineering challenge.",
+    link: "https://drive.google.com/file/d/1E5VCenZyly25WzkLpRCkOS40ec2Ozjnu/view?usp=drivesdk",
+  },
+  {
+    icon: "",
     title: "EY Hackathon",
     description:
       "Built Loanease — an AI-driven conversational assistant automating personal loan acquisition, solving a challenge proposed by TATA Capital.",
   },
   {
-    title: "LeetCode Rating 1710 · Top 10%",
+    icon: "",
+    title: "400+ Problems Solved",
     description:
-      "300+ problems solved spanning Dynamic Programming, Graphs, and Trees with consistent contest participation.",
+      "LeetCode Knight, Codeforces Specialist and CodeChef 3★ — consistent contest participation across platforms.",
   },
   {
-    title: "CodeChef 2-Star",
+    icon: "",
+    title: "Executive Body Member, IET BIT Mesra",
     description:
-      "Active competitive programmer on Codeforces and CodeChef global rounds, refining algorithmic efficiency under strict constraints.",
+      "Organised and coordinated multiple campus coding competitions involving 200+ participants.",
   },
 ];

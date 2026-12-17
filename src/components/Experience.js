@@ -6,10 +6,10 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="py-28 px-6 md:px-16 lg:px-32 xl:px-48 max-w-6xl mx-auto"
+      className="py-28 px-6 md:px-10 lg:px-16 xl:px-24 max-w-7xl mx-auto"
     >
       <RevealOnScroll>
-        <SectionHeading number="02" title="Experience" />
+        <SectionHeading number="03" title="Experience" />
       </RevealOnScroll>
 
       <div className="max-w-2xl">
@@ -41,6 +41,29 @@ export default function Experience() {
                   </li>
                 ))}
               </ul>
+
+              {(exp.liveUrl || exp.githubUrl || exp.Certificate) && (
+                <div className="mt-4 flex gap-5 font-mono text-sm">
+                  {exp.liveUrl && (
+                    <a href={exp.liveUrl} target="_blank" rel="noreferrer"
+                      className="text-sage hover:underline underline-offset-4">
+                      Live Demo ↗
+                    </a>
+                  )}
+                  {exp.githubUrl && (
+                    <a href={exp.githubUrl} target="_blank" rel="noreferrer"
+                      className="text-sage hover:underline underline-offset-4">
+                      GitHub ↗
+                    </a>
+                  )}
+                  {exp.Certificate && (
+                    <a href={exp.Certificate} target="_blank" rel="noreferrer"
+                      className="text-sage hover:underline underline-offset-4">
+                      Certificate ↗
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
           </RevealOnScroll>
         ))}
